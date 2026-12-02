@@ -1,2 +1,1 @@
-# ARGUS-NetraATM
-ATM CCTV Suspect Face Extraction and Cross-Footage Comparison Prototype
+AI-powered ATM CCTV video forensics platform for face extraction, cross-footage search, and evidence management.
